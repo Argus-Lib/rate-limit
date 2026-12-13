@@ -1,0 +1,2 @@
+/usr/bin/ar qc libargus_ratelimit.a CMakeFiles/argus_ratelimit.dir/src/limiter.cpp.o
+/usr/bin/ranlib libargus_ratelimit.a

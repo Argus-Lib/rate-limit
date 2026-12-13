@@ -1,0 +1,1622 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/local/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/Users/wang/.codebuddy/bin/uname"
+      - "/Users/wang/.pyenv/shims/uname"
+      - "/Users/wang/.composer/vendor/bin/uname"
+      - "/Users/wang/.python3/venv/bin/uname"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Darwin - 22.6.0 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/local/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/Users/wang/.codebuddy/bin/gmake"
+      - "/Users/wang/.pyenv/shims/gmake"
+      - "/Users/wang/.composer/vendor/bin/gmake"
+      - "/Users/wang/.python3/venv/bin/gmake"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/usr/local/go/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/Users/wang/.cargo/bin/gmake"
+      - "/Users/wang/.local/bin/gmake"
+      - "/usr/local/anaconda3/bin/gmake"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/gmake"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/gmake"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/gmake"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/gmake"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/gmake"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/gmake"
+      - "/usr/local/bin/make"
+      - "/usr/local/sbin/make"
+      - "/Users/wang/.codebuddy/bin/make"
+      - "/Users/wang/.pyenv/shims/make"
+      - "/Users/wang/.composer/vendor/bin/make"
+      - "/Users/wang/.python3/venv/bin/make"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/make"
+      - "/System/Cryptexes/App/usr/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/local/bin/c++"
+      - "/usr/local/sbin/c++"
+      - "/Users/wang/.codebuddy/bin/c++"
+      - "/Users/wang/.pyenv/shims/c++"
+      - "/Users/wang/.composer/vendor/bin/c++"
+      - "/Users/wang/.python3/venv/bin/c++"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/c++"
+      - "/System/Cryptexes/App/usr/bin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is AppleClang, found in:
+        /Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/4.4.2/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:323 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting CXX compiler apple sysroot: "/usr/bin/c++" "-E" "apple-sdk.cpp"
+        # 1 "apple-sdk.cpp"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 398 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.cpp" 2
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 243 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 165 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 166 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 167 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 244 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.cpp" 2
+        
+        
+      Found apple sysroot: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/usr/local/sbin/objcopy"
+      - "/Users/wang/.codebuddy/bin/objcopy"
+      - "/Users/wang/.pyenv/shims/objcopy"
+      - "/Users/wang/.composer/vendor/bin/objcopy"
+      - "/Users/wang/.python3/venv/bin/objcopy"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/objcopy"
+      - "/System/Cryptexes/App/usr/bin/objcopy"
+      - "/bin/objcopy"
+      - "/usr/sbin/objcopy"
+      - "/sbin/objcopy"
+      - "/usr/local/go/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
+      - "/Users/wang/.cargo/bin/objcopy"
+      - "/Users/wang/.local/bin/objcopy"
+      - "/usr/local/anaconda3/bin/objcopy"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/objcopy"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/objcopy"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/objcopy"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/objcopy"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/objcopy"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/objcopy"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/bin/readelf"
+      - "/usr/local/bin/readelf"
+      - "/usr/local/sbin/readelf"
+      - "/Users/wang/.codebuddy/bin/readelf"
+      - "/Users/wang/.pyenv/shims/readelf"
+      - "/Users/wang/.composer/vendor/bin/readelf"
+      - "/Users/wang/.python3/venv/bin/readelf"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/readelf"
+      - "/System/Cryptexes/App/usr/bin/readelf"
+      - "/bin/readelf"
+      - "/usr/sbin/readelf"
+      - "/sbin/readelf"
+      - "/usr/local/go/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
+      - "/Users/wang/.cargo/bin/readelf"
+      - "/Users/wang/.local/bin/readelf"
+      - "/usr/local/anaconda3/bin/readelf"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/readelf"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/readelf"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/readelf"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/readelf"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/readelf"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/Users/wang/.codebuddy/bin/dlltool"
+      - "/Users/wang/.pyenv/shims/dlltool"
+      - "/Users/wang/.composer/vendor/bin/dlltool"
+      - "/Users/wang/.python3/venv/bin/dlltool"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/usr/local/go/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/Users/wang/.cargo/bin/dlltool"
+      - "/Users/wang/.local/bin/dlltool"
+      - "/usr/local/anaconda3/bin/dlltool"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/dlltool"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/dlltool"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/dlltool"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/dlltool"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/dlltool"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/usr/local/sbin/addr2line"
+      - "/Users/wang/.codebuddy/bin/addr2line"
+      - "/Users/wang/.pyenv/shims/addr2line"
+      - "/Users/wang/.composer/vendor/bin/addr2line"
+      - "/Users/wang/.python3/venv/bin/addr2line"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/addr2line"
+      - "/System/Cryptexes/App/usr/bin/addr2line"
+      - "/bin/addr2line"
+      - "/usr/sbin/addr2line"
+      - "/sbin/addr2line"
+      - "/usr/local/go/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
+      - "/Users/wang/.cargo/bin/addr2line"
+      - "/Users/wang/.local/bin/addr2line"
+      - "/usr/local/anaconda3/bin/addr2line"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/addr2line"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/addr2line"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/addr2line"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/addr2line"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/addr2line"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/addr2line"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/Users/wang/.codebuddy/bin/tapi"
+      - "/Users/wang/.pyenv/shims/tapi"
+      - "/Users/wang/.composer/vendor/bin/tapi"
+      - "/Users/wang/.python3/venv/bin/tapi"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/usr/local/go/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/Users/wang/.cargo/bin/tapi"
+      - "/Users/wang/.local/bin/tapi"
+    found: "/usr/local/anaconda3/bin/tapi"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Platform/Darwin.cmake:66 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/Users/wang/.codebuddy/bin/"
+      - "/Users/wang/.pyenv/shims/"
+      - "/Users/wang/.composer/vendor/bin/"
+      - "/Users/wang/.python3/venv/bin/"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/go/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/wang/.cargo/bin/"
+      - "/Users/wang/.local/bin/"
+      - "/usr/local/anaconda3/bin/"
+      - "/usr/local/Cellar/pyenv/2.5.3/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin/"
+      - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin/"
+    searched_directories:
+      - "/usr/local/bin/install_name_tool"
+      - "/usr/local/sbin/install_name_tool"
+      - "/Users/wang/.codebuddy/bin/install_name_tool"
+      - "/Users/wang/.pyenv/shims/install_name_tool"
+      - "/Users/wang/.composer/vendor/bin/install_name_tool"
+      - "/Users/wang/.python3/venv/bin/install_name_tool"
+      - "/Users/wang/.nvm/versions/node/v22.12.0/bin/install_name_tool"
+      - "/System/Cryptexes/App/usr/bin/install_name_tool"
+    found: "/usr/bin/install_name_tool"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/usr/local/sbin"
+        - "/Users/wang/.codebuddy/bin"
+        - "/Users/wang/.pyenv/shims"
+        - "/Users/wang/.composer/vendor/bin"
+        - "/Users/wang/.python3/venv/bin"
+        - "/Users/wang/.nvm/versions/node/v22.12.0/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/go/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/wang/.cargo/bin"
+        - "/Users/wang/.local/bin"
+        - "/Users/wang/.local/bin"
+        - "/usr/local/anaconda3/bin"
+        - "/usr/local/Cellar/pyenv/2.5.3/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/asana/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/code-review/unknown/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/figma/1.0.0/bin"
+        - "/Users/wang/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2"
+      binary: "/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_48d3b/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_48d3b.dir/build.make CMakeFiles/cmTC_48d3b.dir/build
+        Building CXX object CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -Wl,-v -MD -MT CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Apple clang version 14.0.3 (clang-1403.0.22.14.1)
+        Target: x86_64-apple-darwin22.6.0
+        Thread model: posix
+        InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+        clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple x86_64-apple-macosx13.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=13.3 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=lldb -target-linker-version 857.1 -v -fcoverage-compilation-dir=/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3 -dependency-file CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -stdlib=libc++ -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -fdebug-compilation-dir=/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2 -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -no-opaque-pointers -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -mllvm -disable-aligned-alloc-awareness=1 -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 14.0.3 (clang-1403.0.22.14.1) default target x86_64-apple-darwin22.6.0
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/local/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1
+         /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+         /Library/Developer/CommandLineTools/usr/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        Linking CXX executable cmTC_48d3b
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48d3b.dir/link.txt --verbose=1
+        Apple clang version 14.0.3 (clang-1403.0.22.14.1)
+        Target: x86_64-apple-darwin22.6.0
+        Thread model: posix
+        InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch x86_64 -platform_version macos 13.0.0 13.3 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o cmTC_48d3b -L/usr/local/lib -v CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld  PROJECT:ld64-857.1
+        BUILD 23:13:24 May  7 2023
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
+        Library search paths:
+        	/usr/local/lib
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib
+        Framework search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_48d3b
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:160 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/local/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+          add: [/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+          add: [/Library/Developer/CommandLineTools/usr/include]
+        end of search list found
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+        collapse include dir [/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include] ==> [/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        collapse include dir [/Library/Developer/CommandLineTools/usr/include] ==> [/Library/Developer/CommandLineTools/usr/include]
+        implicit include dirs: [/usr/local/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1;/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include;/Library/Developer/CommandLineTools/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_48d3b/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_48d3b.dir/build.make CMakeFiles/cmTC_48d3b.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -Wl -v -MD -MT CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Apple clang version 14.0.3 (clang-1403.0.22.14.1)]
+        ignore line: [Target: x86_64-apple-darwin22.6.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
+        ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple x86_64-apple-macosx13.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=13.3 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=lldb -target-linker-version 857.1 -v -fcoverage-compilation-dir=/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3 -dependency-file CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -stdlib=libc++ -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -fdebug-compilation-dir=/Users/wang/study/argus/rate-limit/cpp/build/CMakeFiles/CMakeScratch/TryCompile-B4D1B2 -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -no-opaque-pointers -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -mllvm -disable-aligned-alloc-awareness=1 -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 14.0.3 (clang-1403.0.22.14.1) default target x86_64-apple-darwin22.6.0]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+        ignore line: [ /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking CXX executable cmTC_48d3b]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48d3b.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 14.0.3 (clang-1403.0.22.14.1)]
+        ignore line: [Target: x86_64-apple-darwin22.6.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch x86_64 -platform_version macos 13.0.0 13.3 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o cmTC_48d3b -L/usr/local/lib -v CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch x86_64 -platform_version macos 13.0.0 13.3 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o cmTC_48d3b -L/usr/local/lib -v CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/lib/darwin/libclang_rt.osx.a]
+          arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Library/Developer/CommandLineTools/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [x86_64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [13.0.0] ==> ignore
+          arg [13.3] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_48d3b] ==> ignore
+          arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_48d3b.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/lib/darwin/libclang_rt.osx.a]
+        linker tool for 'CXX': /Library/Developer/CommandLineTools/usr/bin/ld 
+        Library search paths: [;/usr/local/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        Framework search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/]
+        remove lib [System]
+        remove lib [/Library/Developer/CommandLineTools/usr/lib/clang/14.0.3/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/usr/local/lib] ==> [/usr/local/lib]
+        collapse library dir [/usr/local/lib] ==> [/usr/local/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        collapse framework dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: [c++]
+        implicit objs: []
+        implicit dirs: [/usr/local/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        implicit fwks: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/Library/Developer/CommandLineTools/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld  PROJECT:ld64-857.1
+      BUILD 23:13:24 May  7 2023
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 14.0.3, (clang-1403.0.22.14.1) (static support for 29, runtime is 29)
+      TAPI support using: Apple TAPI version 14.0.3 (tapi-1403.0.5.1)
+...
