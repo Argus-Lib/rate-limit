@@ -1,6 +1,6 @@
 # rate-limit — distributed rate limiting
 
-> Part of the [Argus](../README.md) security family.
+> Part of the [Argus](https://github.com/Argus-Lib) security family.
 
 Three algorithms — **token bucket**, **fixed window**, **sliding window** — over a
 **pluggable store**. Every language lives in its own directory and passes the same
