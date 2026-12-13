@@ -1,5 +1,5 @@
 {
-  "name": "@argus/rate-limit",
+  "name": "@argus-lib/rate-limit",
   "version": "0.1.0",
   "description": "Argus rate limiting — distributed token bucket, sliding window, leaky bucket. Redis + in-memory, zero required deps.",
   "type": "module",
@@ -29,6 +29,6 @@
     "vitest": "^2.1.8"
   },
   "dependencies": {
-    "@argus/store": "file:../../store"
+    "@argus-lib/store": "^0.1.0"
   }
 }

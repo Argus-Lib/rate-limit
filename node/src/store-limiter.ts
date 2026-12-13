@@ -1,8 +1,8 @@
-import type { KeyValueStore } from "@argus/store";
+import type { KeyValueStore } from "@argus-lib/store";
 import type { ConsumeOptions, Limiter, RateLimitConfig, RateLimitResult } from "./types.js";
 
 /**
- * A limiter whose algorithm runs over ANY `@argus/store` `KeyValueStore`.
+ * A limiter whose algorithm runs over ANY `@argus-lib/store` `KeyValueStore`.
  *
  * Storage is fully configurable: pass an in-memory store (default), a Redis
  * store, or your own implementation. The algorithm math (token bucket / fixed /

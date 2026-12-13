@@ -1,6 +1,6 @@
 // Generates ../spec/vectors/ratelimit-v1.json from the Node reference impl.
 import { StoreLimiter } from "./dist/index.js";
-import { MemoryStore } from "@argus/store";
+import { MemoryStore } from "@argus-lib/store";
 import { writeFileSync } from "node:fs";
 
 const T0 = 1_700_000_000_000;

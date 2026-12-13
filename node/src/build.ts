@@ -1,4 +1,4 @@
-import { createStore, type KeyValueStore, type StoreFactoryOptions } from "@argus/store";
+import { createStore, type KeyValueStore, type StoreFactoryOptions } from "@argus-lib/store";
 import { StoreLimiter } from "./store-limiter.js";
 import type { Limiter, RateLimitConfig } from "./types.js";
 
@@ -15,7 +15,7 @@ export interface BuildLimiterOptions extends StoreFactoryOptions {
  * Build a limiter with **configurable storage**. Storage selection is fully
  * pluggable:
  *   - `{ limiter }` — use a ready limiter
- *   - `{ store }` — run the algorithm over any `@argus/store` KeyValueStore
+ *   - `{ store }` — run the algorithm over any `@argus-lib/store` KeyValueStore
  *   - `{ backend: "redis", redisUrl }` — distributed
  *   - `{ backend: "memory" }` — in-process default
  */

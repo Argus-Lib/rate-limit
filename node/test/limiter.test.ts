@@ -86,7 +86,7 @@ describe("isolation & reset", () => {
   });
 });
 
-import { MemoryStore } from "@argus/store";
+import { MemoryStore } from "@argus-lib/store";
 import { StoreLimiter } from "../src/store-limiter.js";
 import { buildLimiter } from "../src/build.js";
 
