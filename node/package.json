@@ -30,5 +30,23 @@
   },
   "dependencies": {
     "@argus-lib/store": "^0.1.0"
-  }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Argus-Lib/rate-limit.git"
+  },
+  "homepage": "https://github.com/Argus-Lib/rate-limit#readme",
+  "bugs": {
+    "url": "https://github.com/Argus-Lib/rate-limit/issues"
+  },
+  "keywords": [
+    "argus",
+    "security",
+    "captcha",
+    "defense"
+  ],
+  "author": "Argus-Lib contributors"
 }
