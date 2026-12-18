@@ -1,0 +1,27 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Install + build + test, but do not publish
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  id-token: write # npm provenance
+
+jobs:
+  npm-publish:
+    uses: Argus-Lib/.github/.github/workflows/npm-publish.yml@main
+    secrets: inherit
+    with:
+      working-directory: "node"
+      node-version: "22"
+      build-command: "pnpm run build"
+      test-command: "pnpm run test"
+      dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
